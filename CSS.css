@@ -1,0 +1,135 @@
+------------------------------
+CSS INTERVIEW QUESTIONS
+------------------------------
+
+1.What are the three ways to apply css?
+⦁	Inline CSS - * Using Style attribute directly inside the html tag.
+               * It is Highest Specificity,but not reusable.
+
+⦁	Internal CSS - * using <style> tag inside <Head>.
+                 *Works only one page,page level scope.
+.
+
+
+
+⦁	External CSS - * using Separate .css file linked with link tag.
+                  * Best for multiple pages.
+
+
+
+
+2.What's the difference between class and id selector?
+
+⦁	CLASS:  Class can be used for Multiple elements (reusable),by using (.Dot).
+⦁	ID:    ID can be used only one element (it is unique)..By using(#)
+
+
+ 
+3.Types of CSS selectors?
+⦁	Tag Selector - Select All html elements with a specific tag name.
+                   p{
+                     color:"black"
+                    }
+⦁	ID selector  -  Select One Unique elements with specific Unique id.
+                   Use (#) Before the Id name.
+                    #main{
+                          background:"Black"
+                         }
+⦁	Class selector - Select Multiple elements with specific class name.
+⦁	                 Use (.) before the class name.
+                    .main{
+                          color:"Red"
+                          }
+⦁	Group selector  - Apply same style to multiple selectors at once.
+⦁	                  Separate them with (,)
+                      p,h1,h2{
+                              color:"yellow"
+                             }
+⦁	Attribute selector - Select Elements based on their attributes.
+                         input[type="text"]{
+                                             border:2px solid black;
+                                           }
+⦁	Pseudo Selector     - used to style elements based on their state or position.
+                         a:hover{
+                                   color:"red"
+                                 }
+⦁	Combinator selector - Defines the relationship between the elements.(child,descent,adjacent sibling & general sibling).
+                             div>h1{
+                                     color:"red";
+                                   }
+
+
+⦁	Universal Selector - Select all elements on the page by using(*) symbol.
+                         *{
+                            margin:"30px"
+                            padding:"10px"
+                           }
+
+
+4.Explain Positions?
+⦁	The position property is used to control where an elements appear on a webpage,using (Top,Bottom,Right,Left).
+⦁	Static: - It is a default position of all elements is static.we can't change the position of an elements.
+⦁	Relative: We can change the position from it existing position.
+⦁	Fixed: it Stay fixed even when scrolling Doesn't move when page is scrolled.
+⦁	Absolute: it depends upon relative position ,if there is no relative defaultly it will take body as a realtive
+⦁	Sticky: The element scrolls normally at first like (relative),when it reaches the certain point on the page it will sticky to the screen(like Fixed).
+
+
+5.Difference between display:none & Visibilty:hidden?
+
+display:none: removes the element entirely, no space is reserved.
+visibility:hidden: hides the element but still occupies its space in the layout.
+
+
+6.CSS - Cascading style sheet is used to design and style the html page,(colors,fonts,layout).
+
+7.BoxModel In css?
+
+⦁	Box model is describe the structure of every html element as a rectangular box with following layers.
+⦁	    Content - text/Image
+⦁	    Padding - Space b/w contnet and border
+⦁	    Border  - Line around  padding.
+⦁	    margin  - Space outside border.
+
+10 20 -> 10 top & bottom | 20 right & left.
+10 20 30 -> 10 top | 20 right & left | 30 Bottom
+
+8.How to Z index works?
+
+⦁	z index decides which element appears on the top.
+⦁	Z-index only works on positioned elements.
+⦁	if position is not set - z index will not work.
+
+9. Flex box?
+
+⦁	Flex box used for align items in one direction(Horizontal or vertical).
+⦁	Grid is used to align the items in both direction (horizontal & vertical direction)
+
+10.Media quires?
+
+⦁	Media Queries enable the responsive design applying the styles based on screen size or device.
+
+11.center div both hor and ver?
+⦁	using flex box
+⦁	
+** **  .parent{
+           display : flex;
+           justify-content: Centre;
+           alignitems:Centre;
+           height:100vh;
+}
+
+using Position:
+.child{
+         Position : absolute;
+         top :50%;
+         left :50%;
+         transform:translate(50% 50%)
+}
+
+
+12.Convert inline to block line and block line to inline?
+⦁	To change Inline to block line
+display:block
+⦁	To change Block line to lnline .
+      display : Inline;
